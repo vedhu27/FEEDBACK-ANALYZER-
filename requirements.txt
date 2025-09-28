@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-ollama
+openai
+streamlit
+fastapi 
+uvicorn 
+requests
+python-dotenv
